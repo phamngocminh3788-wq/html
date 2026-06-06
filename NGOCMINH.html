@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ngọc Minh</title>
+    <style>
+        /* CSS mặc định  */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            color: #333;
+            background-color: #ffffff;
+        }
+
+        .intro-header {
+            margin-bottom: 20px;
+        }
+
+        /* Ảnh đại diện  */
+        .avatar {
+            width: 280px;
+            height: auto; 
+            object-fit: cover;
+            background-color: #ccc;
+            margin-bottom: 15px;
+        }
+
+        /* Phần hiển thị hình thể thao  */
+        .sports-grid {
+            margin-top: 15px;
+        }
+
+        .sport-item {
+            margin-bottom: 20px;
+        }
+
+        .sport-img {
+            width: 300px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        /* Ô nhập câu hỏi */
+        textarea {
+            width: 100%;
+            height: 80px;
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 8px 16px;
+            cursor: pointer;
+            background-color: #0056d2;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #003d99;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        h2 {
+            color: #0056d2;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="intro-header">
+        <img class="avatar" src="9f54edeb-efde-4b02-b21f-eccff7c58cdf.jpg" alt="Ảnh cá nhân Ngọc Minh">
+        <h1>Xin chào các bạn, mình là Ngọc Minh</h1>
+        <p>Mình sinh năm 2007 và đang sống tại TPHCM</p>
+    </div>
+
+    <section>
+        <p><em>Đây là một bài tập về thiết kế web trên Coursera.</em></p>
+        <p>"Mình tạo trang web nhỏ này để tự giới thiệu bản thân với mọi người"</p>
+        
+        <h2>Một số thông tin cá nhân</h2>
+        <p>Mình là một sinh viên năm nhất của trường Đại Học FPT.</p>
+        <p>Mình đang học chuyên ngành Kỹ Thuật Phần Mềm và có đam mê với lĩnh vực trí tuệ nhân tạo và phát triển phần mềm.</p>
+        <p>Trong thời gian học tập, mình đã tham gia vào nhiều dự án và được hỗ trợ rất nhiều về lĩnh vực chuyên ngành, điều này giúp mình phát triển kỹ năng lập trình và làm việc nhóm.</p>
+    </section>
+
+    <section>
+        <h2>Một số sở thích cá nhân</h2>
+        <ul>
+            <li>Đi ăn</li>
+            <li>Chơi game</li>
+            <li>Thể thao (bóng đá, bóng bàn, pickleball)</li>
+        </ul>
+
+        <div class="sports-grid">
+            <div class="sport-item">
+                <img class="sport-img" src="https://n7media.coolmate.me/image/March2025/bong-da-la-mon-the-thao-dong-doi_82.jpg" alt="Bóng đá">
+                <p>Bóng đá</p>
+            </div>
+            <div class="sport-item">
+                <img class="sport-img" src="https://thethaothienlong.vn/wp-content/uploads/2022/08/cac-loai-bong-ban-1.jpg" alt="Bóng bàn">
+                <p>Bóng bàn</p>
+            </div>
+            <div class="sport-item">
+                <img class="sport-img" src="https://static.foxnews.com/foxnews.com/content/uploads/2024/07/pickleball-paddle-court.jpg" alt="Pickleball">
+                <p>Pickleball</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Thông tin liên lạc cá nhân</h2>
+        <p><strong>Số điện thoại:</strong> 0901234567</p>
+        <p><strong>Email:</strong> abcxyz@gmail.com</p>
+        <p><strong>Facebook:</strong> <a href="https://www.facebook.com/pham.minh.243906" target="_blank">Phạm Minh</a></p>
+
+        <h2>Bạn còn có câu hỏi gì về mình không?</h2>
+        <form onsubmit="alert('Cảm ơn bạn đã đặt câu hỏi!'); return false;">
+            <textarea placeholder="Nhập câu hỏi của bạn vào đây..."></textarea>
+            <br>
+            <button type="submit">Gửi</button>
+        </form>
+    </section>
+
+</body>
+</html>
+
